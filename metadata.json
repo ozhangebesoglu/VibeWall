@@ -1,0 +1,5 @@
+{
+  "name": "VibeWall AI",
+  "description": "Generate stunning high-quality phone wallpapers using Gemini 3 Pro. Describe your vibe, choose your ratio, and remix your favorites.",
+  "requestFramePermissions": []
+}
